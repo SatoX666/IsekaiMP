@@ -18,7 +18,14 @@ The patch was compiled against the development setup. Full two-client stability 
 
 ## Feedback
 
-Open an [issue](https://github.com/SatoX666/IsekaiMP/issues) if you have access to this private repository. After a Steam Workshop publication, comments can also be used for reports. Include the Multiplayer desync report, both Player.log files, mod versions, load order and reproduction steps. Remove personal data from logs before sharing.
+Report bugs in the [Steam Workshop discussion](https://steamcommunity.com/workshop/filedetails/discussion/3867920329/743821739169095989/) or open an [issue](https://github.com/SatoX666/IsekaiMP/issues) if you have access to this private repository. Include the Multiplayer desync report, both Player.log files, mod versions, load order and reproduction steps. Remove personal data from logs before sharing.
+
+### Contact
+
+- Discord: `SatoX666`
+- Telegram: [@SatoX666](https://t.me/SatoX666)
+- Feedback languages: Russian / English
+- Языки обратной связи: русский / английский
 
 ## AI disclosure
 
