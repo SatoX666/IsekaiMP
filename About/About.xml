@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Isekai Multiplayer Compatibility</name>
+  <author>Sato</author>
+  <packageId>sato.isekai.multiplayercompat</packageId>
+  <supportedVersions><li>1.6</li></supportedVersions>
+  <description>Experimental compatibility patch for Multiplayer, Isekai RPG Leveling, Mana Odyssey, Guild, Dungeons and Creatures.</description>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl></li>
+    <li><packageId>rwmt.Multiplayer</packageId><displayName>Multiplayer</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2606448745</steamWorkshopUrl></li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li><li>rwmt.Multiplayer</li>
+    <li>JellyCreative.IsekaiLeveling</li><li>JellyCreative.AManaOdyssey</li>
+    <li>Poupun.GuildFactionAddon</li><li>Poupun.IsekaiDungeonsAddon</li><li>Poupun.IsekaiCreaturesAddon</li>
+  </loadAfter>
+</ModMetaData>

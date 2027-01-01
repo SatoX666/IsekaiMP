@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.6>
+    <li>/</li>
+    <li IfModActive="JellyCreative.IsekaiLeveling">Compat/Leveling</li>
+    <li IfModActive="JellyCreative.AManaOdyssey">Compat/Mana</li>
+    <li IfModActive="Poupun.GuildFactionAddon">Compat/Guild</li>
+    <li IfModActive="Poupun.IsekaiDungeonsAddon">Compat/Dungeons</li>
+    <li IfModActive="Poupun.IsekaiCreaturesAddon">Compat/Creatures</li>
+  </v1.6>
+</loadFolders>
