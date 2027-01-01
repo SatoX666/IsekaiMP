@@ -1,0 +1,28 @@
+[h1]Isekai Multiplayer Compatibility[/h1]
+An experimental RimWorld 1.6 compatibility patch for Zetrith's Multiplayer and the Isekai magic mods.
+
+[h2]What it covers[/h2]
+[list]
+[*]Isekai RPG Leveling — stat allocation, nodes and character templates.
+[*]Mana Odyssey — affinity, spell learning, casting orders and forge actions.
+[*]The Guild — guild board refresh and quest acceptance.
+[*]Isekai Dungeons — dungeon stair commands.
+[*]Isekai Creatures — taming, sealing and creature control actions.
+[/list]
+
+[h2]Requirements and load order[/h2]
+[list]
+[*]RimWorld 1.6, Harmony and Zetrith's Multiplayer.
+[*]Install the Isekai mods you want to use. The patch loads the corresponding modules for active mods.
+[*]Load this patch after Multiplayer and the Isekai mods. Disable other compatibility patches for the same features.
+[*]All players should use identical game and mod versions, load order and settings.
+[/list]
+
+[h2]Experimental status and possible bugs[/h2]
+The patch compiles against the development setup, but full two-client stability has not been verified. Desyncs, missing spell effects, duplicate actions, UI issues or save and reconnect problems may still occur. Dungeon transitions and caravan reforming need particular testing. Back up saves and try a new world first.
+
+[h2]Report a problem[/h2]
+Leave a comment on this Workshop item or open an issue at https://github.com/SatoX666/IsekaiMP/issues if you have repository access. Include the Multiplayer desync report, Player.log from both players, mod list and load order, versions and steps to reproduce. Remove personal information from logs before sharing.
+
+[h2]AI disclosure[/h2]
+The patch and its documentation are AI-generated with OpenAI Codex. The project is experimental and needs multiplayer testing.
